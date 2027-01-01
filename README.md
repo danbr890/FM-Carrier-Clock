@@ -4,6 +4,8 @@ Keeps time by counting the carrier cycles of an FM broadcast station, received
 with an RTL-SDR dongle and GNU Radio. It also compares that clock with NTP time
 to estimate how far the station is off its assigned frequency.
 
+![gui.png](gui.png)
+
 ## Files
 
 | File | Purpose |
